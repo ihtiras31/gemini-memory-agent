@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+set -euo pipefail
+"__PYTHON_BIN__" "__CLI_PY__" sync >/dev/null 2>&1 || true

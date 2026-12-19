@@ -1,0 +1,11 @@
+{
+  "mnemo-auto-sync": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "bash ./hooks/session-start-sync.sh",
+        "timeout": 10
+      }
+    ]
+  }
+}

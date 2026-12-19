@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mnemo-memory": {
+      "command": "__PYTHON_BIN__",
+      "args": ["__MCP_SERVER_PY__"]
+    }
+  }
+}

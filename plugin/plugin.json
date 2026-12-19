@@ -1,0 +1,11 @@
+{
+  "name": "mnemo-memory",
+  "displayName": "Mnemo Memory",
+  "version": "1.0.0",
+  "description": "Persistent cross-chat memory for Antigravity and Gemini: indexes past conversations, resolves contradictions, and recalls facts with hybrid semantic + time-decay + knowledge-graph scoring.",
+  "suggestedPrompts": [
+    "Sync my past Antigravity chats into Mnemo",
+    "What do you remember from my previous conversations?",
+    "Show my Mnemo memory graph and stored facts"
+  ]
+}
